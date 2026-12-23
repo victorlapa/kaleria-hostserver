@@ -17,6 +17,7 @@ Funciona como um mundo do Minecraft: você instala, abre o jogo, cria um mundo e
 | `cliente/modules/client_hostserver` | Tela inicial, lista de mundos e janela Chamar amigos |
 | `navegador/` | Versão para o celular: página, HUD de toque, ponte HTTPS e QR code |
 | `ferramentas/` | Desenha logo, botões e o tema da HUD (precisa de Pillow e numpy) |
+| `mapas/` | Editor de mapas para agentes de IA: copia hunts e quests e gera mapas novos ([guia](mapas/README.md)) |
 
 Portas, só na rede local: TCP 7171, 7172, 8088 e 8450 (celular); UDP 8089.
 

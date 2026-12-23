@@ -40,6 +40,10 @@
 !/cliente/data/styles/
 /cliente/data/styles/*
 !/cliente/data/styles/30-miniwindow.otui
+!/.mcp.json
+!/mapas/
+/mapas/dados/
+/mapas/projetos/
 __pycache__/
 /cliente/mods/.gitignore
 /cliente/mods/README.txt
